@@ -1,0 +1,3 @@
+Basis for quoeto are the three transpositions of CliYuGa. They are derived from the LMR logic and its corresponding evolution to ini and kea.
+You can imagine CliYuGa to consist of a subjective, a formal and an associative language. The triplex of them together with a complex root generates Quoeto. The synchronization of the CliYuGe's and CliYuGo is this graphics realized by an xd4 system.
+![IyouWe-system](https://thinkularity.com/wp-content/uploads/2020/06/cliyuGA.png)
